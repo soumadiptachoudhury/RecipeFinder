@@ -1,0 +1,9 @@
+/* export const white = "#F2F0EF" */
+export const white = "#1d1d1d"
+/* export const white = '#ffe2a2' */
+export const orange = "#fb8500"
+export const yellow = "#ffb703"
+/* export const darkblue = "#023047" */
+export const darkblue = '#ffb703'
+export const blue = "#219ebc"
+export const lightblue = "#8ecae6"
